@@ -1,5 +1,46 @@
 [
   {
+    "at": "2026-12-31T06:16:26.858Z",
+    "changes": [
+      {
+        "kind": "reopened",
+        "code": "160213",
+        "name": "国泰纳斯达克100指数",
+        "company": "国泰基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 10,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "019525",
+        "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)C",
+        "company": "华泰柏瑞基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 5,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "suspended",
+        "code": "016453",
+        "name": "国投瑞银白银期货(LOF)A",
+        "company": "国投瑞银基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 2,
+        "toLimit": 0,
+        "fromState": "limited",
+        "toState": "suspended"
+      }
+    ]
+  },
+  {
     "at": "2026-12-30T10:16:04.123Z",
     "changes": [
       {
