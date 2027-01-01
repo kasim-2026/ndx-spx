@@ -1,10 +1,9 @@
 {
-  "fetchedAt": "2027-01-01T06:16:04.001Z",
-  "okCount": 79,
+  "fetchedAt": "2027-01-01T10:16:05.044Z",
+  "okCount": 80,
   "failed": [
-    "003722",
     "006480",
-    "012751"
+    "012752"
   ],
   "funds": [
     {
@@ -30,6 +29,23 @@
       "company": "国投瑞银基金",
       "index": "NDX",
       "currency": "CNY",
+      "shareClass": "A",
+      "state": "suspended",
+      "stateText": "暂停申购",
+      "stateNote": null,
+      "limit": 0,
+      "redeemStatus": "开放赎回",
+      "indexCode": null,
+      "indexName": null,
+      "yield1y": -47.21,
+      "scale": 8178813148.28
+    },
+    {
+      "code": "003722",
+      "name": "国投瑞银白银期货(LOF)A",
+      "company": "国投瑞银基金",
+      "index": "NDX",
+      "currency": "USD_WIRE",
       "shareClass": "A",
       "state": "suspended",
       "stateText": "暂停申购",
@@ -76,12 +92,12 @@
       "scale": 8178813148.28
     },
     {
-      "code": "012752",
+      "code": "012751",
       "name": "国投瑞银白银期货(LOF)A",
       "company": "国投瑞银基金",
       "index": "NDX",
-      "currency": "CNY",
-      "shareClass": "C",
+      "currency": "USD_WIRE",
+      "shareClass": "A",
       "state": "suspended",
       "stateText": "暂停申购",
       "stateNote": null,
@@ -1351,23 +1367,6 @@
       "scale": 8178813148.28
     },
     {
-      "code": "003722",
-      "name": "国投瑞银白银期货(LOF)A",
-      "company": "国投瑞银基金",
-      "index": "NDX",
-      "currency": "USD_WIRE",
-      "shareClass": "A",
-      "state": "suspended",
-      "stateText": "暂停申购",
-      "stateNote": null,
-      "limit": 0,
-      "redeemStatus": "开放赎回",
-      "indexCode": null,
-      "indexName": null,
-      "yield1y": -47.21,
-      "scale": 8178813148.28
-    },
-    {
       "code": "006480",
       "name": "国投瑞银白银期货(LOF)A",
       "company": "国投瑞银基金",
@@ -1385,12 +1384,12 @@
       "scale": 8178813148.28
     },
     {
-      "code": "012751",
+      "code": "012752",
       "name": "国投瑞银白银期货(LOF)A",
       "company": "国投瑞银基金",
       "index": "NDX",
-      "currency": "USD_WIRE",
-      "shareClass": "A",
+      "currency": "CNY",
+      "shareClass": "C",
       "state": "suspended",
       "stateText": "暂停申购",
       "stateNote": null,
